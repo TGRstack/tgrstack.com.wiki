@@ -25,3 +25,6 @@ LEGEND: ^ not started, * incomplete, $ has tutorials
 - **ts-react-app**    [wiki] [git](/Falieson/2018-typescript-react-app)
 - **ts-react-module** [wiki] [git](/Falieson/2018-typescript-react-module)
 - **ts-gql-endpoint** [wiki] [git](/Falieson/2018-typescript-graphql-endpoint)
+
+## Tutorials
+- [Install MongoDB](/Falieson/tgrstack.com/wiki/Install-MongoDB)
