@@ -1,17 +1,21 @@
 ## Breakdown of TGR-Stack starter-kit projects
 
 ```text
-- Fullstack (this for prototyping)
+LEGEND: ^ not started, * incomplete, $ has tutorials
+
+* Fullstack
 - Modules
-  - ts                      : reused JS w/ declarations
-  - ts-gql-endpoint         : access DBs
+  $ ts                      : reused JS w/ declarations
+  ^ ts-gql-endpoint         : access DBs
   - ts-react                : reused UI w/ declarations
   - ts-react-app            : routing, layouts, and data
-  - ts-react-native-app     : for iOS, Android
-  - ts-react-electron-app   : for desktop
+  ^ ts-react-native-app     : for iOS, Android
+  ^ ts-react-electron-app   : for desktop
+  ^ ts-cli                  : shell scripting
+  ^ tgr-cli                 : framework manager (updates, bury internals), global config
 - Server
   - ts-express              : loads apps
-  - ts-koa                  : coming soon...
+  ^ ts-koa                  : coming soon...
 ```
 
 ## Modules that link to this wiki
