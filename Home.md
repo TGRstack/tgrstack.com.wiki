@@ -15,7 +15,10 @@ LEGEND: ^ not started, * incomplete, $ has tutorials
   ^ tgr-cli                 : framework manager (updates, bury internals), global config
 - Server
   - ts-express              : loads apps
-  ^ ts-koa                  : coming soon...
+  ^ ts-koa                  : ... eventually
+- VScode                
+  ^ tgr-vscode-core         : primary extensions for TGR development
+  ^ tgr-vscode-extra        : recommended extensions for TGR development
 ```
 
 ## Modules that link to this wiki
