@@ -13,6 +13,10 @@ some description...
     - ts-module **to** _[ts-react-module or ts-gql-endpoint]_
     - ts-react-module **to** ts-react-app 
     - _[ts-react-app or ts-gql-endpoint]_ **to** tgr-fullstack
+  - shell script for updating config
+    - like I do in `nps npm.audit` to toggle package-lock=true|false in .nvmrc
+    - like i do in `nps open.web` to use the right browser per OS.platform()
+    - nodemon.json events per OS.platform()
 - three column layout
     - left: up to 2 row layout
       - menu, commands
