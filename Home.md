@@ -37,9 +37,9 @@ LEGEND: + useable, $ has tutorials, * incomplete, ^ not started
 - **tgr-cli**    [wiki](/Falieson/tgrstack.com/wiki/tgr-cli) [git]
 
 ## How to modify TGRStack for...
-- [How to add React to TGRStack]
 - [How to add React-Native / Expo to TGRStack]
 - [How to add Phaser to TGRStack]
+- [How to add Redux to TGRStack]
 
 ## Tutorials
 - [Install MongoDB](/Falieson/tgrstack.com/wiki/Install-MongoDB)
