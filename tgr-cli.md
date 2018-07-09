@@ -13,3 +13,9 @@ some description...
     - ts-module **to** _[ts-react-module or ts-gql-endpoint]_
     - ts-react-module **to** ts-react-app 
     - _[ts-react-app or ts-gql-endpoint]_ **to** tgr-fullstack
+- three column layout
+    - left: up to 2 row layout
+      - menu, commands
+      - stages & current stage output (when doing combined actions like an upgrade from ts-module to tgr-fullstack)
+    - middle: htop
+    - right: log
