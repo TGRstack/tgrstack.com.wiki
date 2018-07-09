@@ -1,9 +1,9 @@
 ## Breakdown of TGR-Stack starter-kit projects
 
 ```text
-LEGEND: ^ not started, * incomplete, $ has tutorials
+LEGEND: + useable, $ has tutorials, * incomplete, ^ not started
 
-* Fullstack
++ Fullstack
 - Modules
   $ ts                      : reused JS w/ declarations
   ^ ts-gql-endpoint         : access DBs
@@ -13,9 +13,15 @@ LEGEND: ^ not started, * incomplete, $ has tutorials
   ^ ts-react-electron-app   : for desktop
   ^ ts-cli                  : shell scripting
   ^ tgr-cli                 : framework manager (updates, bury internals), global config
+
 - Server
   - ts-express              : loads apps
   ^ ts-koa                  : ... eventually
+
+- Examples
+  ^ tgr-chess               : tgr-fullstack w/ PhaserJS and Expo (React-Native)
+  ^ tgr-final               : example of all modules combined for large scale development
+
 - VScode                
   ^ tgr-vscode-core         : primary extensions for TGR development
   ^ tgr-vscode-extra        : recommended extensions for TGR development
@@ -30,5 +36,11 @@ LEGEND: ^ not started, * incomplete, $ has tutorials
 - **ts-gql-endpoint** [wiki] [git](/Falieson/2018-typescript-graphql-endpoint)
 - **tgr-cli**    [wiki](/Falieson/tgrstack.com/wiki/tgr-cli) [git]
 
+## How to modify TGRStack for...
+- [How to add React to TGRStack]
+- [How to add React-Native / Expo to TGRStack]
+- [How to add Phaser to TGRStack]
+
 ## Tutorials
 - [Install MongoDB](/Falieson/tgrstack.com/wiki/Install-MongoDB)
+
