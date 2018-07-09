@@ -7,8 +7,9 @@ If you don't have MongoDB installed you'll get the error
 This means you need to install!
 
 [Ubuntu Instructions](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-ubuntu/) that I am essenteially copy pasting here.
+[OSX Instructions](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-os-x/) homebrew commands also  pasted below
 
-## Steps
+## Ubuntu Steps
 
 - `sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv 9DA31620334BD75D9DCB49F368818C72E52529D4`
 - (ubu16 only) `echo "deb [ arch=amd64,arm64 ] https://repo.mongodb.org/apt/ubuntu xenial/mongodb-org/4.0 multiverse" | sudo tee /etc/apt/sources.list.d/mongodb-org-4.0.list`
@@ -20,4 +21,19 @@ If you hit some issues you may have to run the additional commands...
 ```bash
 sudo dpkg -i --force-all /var/cache/apt/archives/mongodb-org-tools_4.0.0_amd64.deb
 sudo apt --fix-broken install
+```
+
+## OSX Steps
+
+### Install Homebrew
+
+```bash
+/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+export PATH=/usr/local/bin:$PATH
+```
+
+### Install Mongo
+
+```bash
+brew update && brew install mongodb
 ```
