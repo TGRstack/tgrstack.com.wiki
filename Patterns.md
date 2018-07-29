@@ -6,7 +6,7 @@
 
 ### Dependencies
 #### For example when writing a module locally in a tgr-app.
-The new module is placed in a 'modules' directory because the end-goal is to refactor it into a standalone `ts-react-module` which can then be installed via npm from a private registry.
+The new module is placed in a "modules" directory because the end-goal is to refactor it into a standalone `ts-react-module` which can then be installed via npm from a private registry.
 
 This means that there is some duplication between the new module's file structure and that of the parent-app.
 
