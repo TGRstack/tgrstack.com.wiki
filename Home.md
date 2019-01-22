@@ -29,11 +29,12 @@ LEGEND: + useable, $ has tutorials, * incomplete, ^ not started
 
 ## Modules that link to this wiki
 
+- **ts-react-app**    [wiki] [git](/TGRstack/react-app)
+- **ts-gql-endpoint** [wiki] [git](/TGRstack/skeleton-ts-gql-endpoint)
 - **ts-module**       [wiki] [git](/Falieson/2018-typescript-module)
 - **ts-gql-react-fullstack**    [wiki](/Falieson/tgrstack.com/wiki/ts-gql-react-fullstack-home-page) [git](/Falieson/2018-typescript-graphql-react-fullstack)
-- **ts-react-app**    [wiki] [git](/Falieson/2018-typescript-react-app)
+
 - **ts-react-module** [wiki] [git](/Falieson/2018-typescript-react-module)
-- **ts-gql-endpoint** [wiki] [git](/Falieson/2018-typescript-graphql-endpoint)
 - **tgr-cli**    [wiki](/Falieson/tgrstack.com/wiki/tgr-cli) [git]
 
 ## How to modify TGRStack for...
