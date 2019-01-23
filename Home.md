@@ -1,3 +1,5 @@
+TGR - Typescript Graphql React
+
 ## Breakdown of TGR-Stack starter-kit projects
 
 ```text
