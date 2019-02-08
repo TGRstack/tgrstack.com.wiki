@@ -17,7 +17,9 @@ LEGEND: + useable, $ has tutorials, * incomplete, ^ not started
   ^ tgr-cli                 : framework manager (updates, bury internals), global config
 
 - Server
-  - ts-express              : loads apps
+  + ts-express              : loads apps
+  + tg-express              : graphql api endpoint
+  + tgr-express             : serves react app
   ^ ts-koa                  : ... eventually
 
 - Examples
@@ -29,14 +31,14 @@ LEGEND: + useable, $ has tutorials, * incomplete, ^ not started
   ^ tgr-vscode-extra        : recommended extensions for TGR development
 ```
 
-## Modules that link to this wiki
+## things that are served by this wiki
 
 - **ts-react-app**    [wiki] [git](/TGRstack/react-app)
 - **ts-gql-endpoint** [wiki] [git](/TGRstack/skeleton-ts-gql-endpoint)
-- **ts-module**       [wiki] [git](/Falieson/2018-typescript-module)
-- **ts-gql-react-fullstack**    [wiki](/Falieson/tgrstack.com/wiki/ts-gql-react-fullstack-home-page) [git](/Falieson/2018-typescript-graphql-react-fullstack)
+- **ts-module**       [wiki] [git](/Falieson/2018-typescript-module) - 2018
+- **ts-gql-react-fullstack**    [wiki](/TGRstack/tgrstack.com/wiki/ts-gql-react-fullstack-home-page) [git](/TGRstack/typescript-graphql-react-app-express)
 
-- **ts-react-module** [wiki] [git](/Falieson/2018-typescript-react-module)
+- **ts-react-module** [wiki] [git](/Falieson/2018-typescript-react-module) - 2018
 - **tgr-cli**    [wiki](/Falieson/tgrstack.com/wiki/tgr-cli) [git]
 
 ## How to modify TGRStack for...
