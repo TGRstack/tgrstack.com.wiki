@@ -2,7 +2,7 @@
 
 ## Webpack
 
-Webpack instead of gulp, bower, <some unproven competitor w/o a major community>.
+Webpack instead of gulp, bower, <some unproven competitor w/o a major community like Rollup or Parcel>.
 
 
 ## Typescript
